@@ -167,7 +167,7 @@
 
       <h3 class="group">Past</h3>
       <div class="grid two-col">
-        <div class="card"><div class="body"><p class="kicker">NASA SEES Internship &#xb7; 2024</p><h3>High-Altitude Balloon</h3><p>Designed, launched, and recovered a high-altitude balloon; presented the team's published findings at AGU 2024.</p></div></div>
+        <a class="card" href="#high-altitude-balloon"><div class="body"><p class="kicker">NASA SEES Internship &#xb7; 2024</p><h3>High-Altitude Balloon</h3><p>Designed, launched, and recovered a high-altitude balloon; presented the team's published findings at AGU 2024.</p><span class="go">View project &#x2192;</span></div></a>
         <div class="card"><div class="body"><p class="kicker">Assistive devices &#xb7; 2021&#x2013;23</p><h3>EasyElevate &amp; ExploWalker</h3><p>Co-founded and prototyped a self-extending cane and a self-returning walker, with C++ control software, placing top 3 at the CIJE (Center for Initiatives in Jewish Education) state competition.</p></div></div>
       </div>
     </section>
@@ -190,10 +190,10 @@
   <div class="wrap proj-top">
     <a class="back" href="#top">&#x2190; Home</a>
     <h1>Resume</h1>
-    <div class="btns" style="margin-top:4px"><a class="btn solid" id="pdfLink" href="SadieLemmerResume.pdf?v=1110" target="_blank" rel="noopener">Open PDF</a></div>
+    <div class="btns" style="margin-top:4px"><a class="btn solid" id="pdfLink" href="SadieLemmerResume.pdf?v=1204" target="_blank" rel="noopener">Open PDF</a></div>
   </div>
   <div class="wrap">
-    <figure class="paper"><img src="images/resume.jpg" alt="Sadie Lemmer's one-page resume: education at Duke University, engineering experience at LabRAT, Duke AERO, HEICO Jet Avion, AccessiBath, Pioneer Academics, NASA/UT-Austin SEES and EasyElevate &amp; ExploWalker, campus involvement, and skills" width="1445" height="1870"></figure>
+    <figure class="paper"><img src="images/resume.jpg?v=1204" alt="Sadie Lemmer's one-page resume: education at Duke University; engineering experience at LabRAT, HEICO Jet Avion, NASA/UT-Austin SEES and Pioneer Academics; engineering projects with Duke AERO, AccessiBath and EasyElevate &amp; ExploWalker; additional experience; and skills" width="1700" height="2200"></figure>
   </div>
 </article>
 
@@ -289,37 +289,40 @@
   </div>
 
   <div class="wrap">
-    <section class="sec two">
-      <figure class="shot"><img src="images/accessibath.webp" alt="AccessiBath prototype: PVC frame holding a blue water tub, hair-wash basin on a stand, drain bucket and soap reservoir" width="861" height="900"></figure>
-      <div class="txt"><h2>The Goal</h2><p>Bedridden patients often only get sponge baths, which are undignified, often unhygienic and labor-intensive for caretakers. The goal: an accessible, comfortable way for patients to take a <i><b>real</b> bath</i>.</p></div>
-    </section>
+    <div class="proj-head">
+      <figure class="photo-portrait"><img fetchpriority="high" src="images/accessibath.webp" alt="AccessiBath prototype: PVC frame holding a blue water tub, hair-wash basin on a stand, drain bucket and soap reservoir" width="861" height="900"></figure>
 
-    <section class="sec">
-      <h2>Who, What, Where.</h2>
-      <div class="prose">
-        <p>For our first-year design project, our team of four developed a bed bath concept inspired by our client, Lee Clayton, and his connection to The Forest at Duke, a retirement community in Durham, North Carolina. He wanted residents to experience a warm, comfortable bath that felt more like a traditional one. I designed the water system, including a custom pipe network, jets, and drainage.</p>
-      </div>
-    </section>
-  </div>
-
-  <div class="band">
-    <div class="wrap trio">
-      <div><h3>1 &#xb7; Clean</h3><p>Pressurized jets with soap drawn in through a venturi valve to reach the whole body.</p></div>
-      <div><h3>2 &#xb7; Comfortable</h3><p>An inclined mesh seat with a built-in hole for waste and a cushioned hair-wash basin to support the patient's body and head.</p></div>
-      <div><h3>3 &#xb7; Portable</h3><p>A rolling frame with hose connection ports can connect to any water source while draining to an external tank.</p></div>
+      <section class="sec panel context" aria-labelledby="h-ab-context">
+        <h2 id="h-ab-context">Context</h2>
+        <div class="prose">
+          <p>Bedridden patients often only get sponge baths, which are undignified, often unhygienic and labor-intensive for caretakers. For our first-year design project, our team of four built a portable bath for our client, Lee Clayton, who wanted residents of The Forest at Duke retirement community to have a warm bath that felt like a real one.</p>
+          <p>I designed the water system: the custom pipe network, jets and drainage.</p>
+        </div>
+        <div class="nums facts">
+          <div><b>Any tap</b><span>hose ports run it off an existing water source</span></div>
+          <div><b>8 tests</b><span>pass/fail targets set before building, 3&#x2013;20 runs each</span></div>
+          <div><b>&lt; 1 cm</b><span>frame shift under increasing load in the tub</span></div>
+          <div><b>&lt; 2 cm</b><span>mesh sag holding 20 lb for 2 hours</span></div>
+        </div>
+      </section>
     </div>
-  </div>
 
-  <div class="wrap">
     <section class="sec">
-      <h2>The Water System</h2>
+      <h2>Demo Video</h2>
+      <div class="video-embed"><iframe src="https://drive.google.com/file/d/1OtIPjzsspouBvjSr5wxGU6_FY0VpV8B1/preview" title="AccessiBath demo video" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></div>
+      <p class="note">Not playing? <a href="https://drive.google.com/file/d/1OtIPjzsspouBvjSr5wxGU6_FY0VpV8B1/view" target="_blank" rel="noopener">Open it in Google Drive</a>.</p>
+    </section>
+
+    <section class="sec">
+      <h2>Design</h2>
       <div class="water">
       <div class="prose">
-        <p>The system connects directly to an existing water source, draws soap in through a venturi attachment, sprays through adjustable jets in the tub walls, and carries waste water through a drain line to an external tank that is easy to empty.</p>
+        <p>Water comes in from an existing source, picks up soap through a venturi attachment, sprays through jets in the tub walls, and drains to an external tank.</p>
         <ul>
-          <li><strong>Jets:</strong> gentle pressure with adjustable heads for different bath settings.</li>
-          <li><strong>Retractable tarp:</strong> waterproof and adjustable with Velcro, so that water stays in the tub and the patient is exposed as little as possible.</li>
-          <li><strong>Drainage:</strong> floor drain to an external tank, keeping waste away from the patient.</li>
+          <li><strong>Jets:</strong> gentle, adjustable heads that reach the whole body.</li>
+          <li><strong>Inclined mesh seat:</strong> supports the patient, with a built-in hole for waste, plus a cushioned hair-wash basin.</li>
+          <li><strong>Retractable tarp:</strong> waterproof and closed with Velcro, keeping water in and the patient covered.</li>
+          <li><strong>Rolling frame:</strong> moves to the bedside and drains to an easy-to-empty tank.</li>
         </ul>
       </div>
       <figure class="shot proto"><img src="images/accessibath-tub.jpg" alt="Looking down into the blue tub: black mesh seat stretched across it, jet fittings in the walls and the white PVC water system along one side." width="1125" height="1500"></figure>
@@ -328,7 +331,6 @@
 
     <section class="sec">
       <h2>Testing</h2>
-      <p style="margin-bottom:18px">Each requirement became a pass/fail test with a numeric target, set before we built anything.</p>
       <div class="tbl"><table>
         <thead><tr><th>Criterion</th><th>Test</th><th>Pass if</th><th>Result</th></tr></thead>
         <tbody>
@@ -344,16 +346,10 @@
       </table></div>
     </section>
 
-
-    <section class="sec">
-      <h2>Demo Video</h2>
-      <a class="video-link" href="https://drive.google.com/file/d/1OtIPjzsspouBvjSr5wxGU6_FY0VpV8B1/view" target="_blank" rel="noopener"><span class="play" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"></path></svg></span><span class="vl-txt"><b>Watch the AccessiBath demo</b><span>Opens in Google Drive</span></span></a>
-    </section>
-
     <section class="sec">
       <h2>Project Poster</h2>
       <a class="poster" href="images/accessibath-poster.jpg" target="_blank" rel="noopener"><img src="images/accessibath-poster.jpg" alt="AccessiBath team poster, Duke Pratt School of Engineering, by Sabrina Baker, Sadie Lemmer, Claire Li and Maya Puterman: background and problem, design blocks, labeled photos of the prototype, the design criteria and testing table, conclusion and acknowledgements." width="1179" height="1116" loading="lazy"></a>
-      <p style="margin-top:10px;color:var(--muted);font-size:.9rem">Click the poster to open it full size.</p>
+      <p class="note">Click the poster to open it full size.</p>
     </section>
 
     <div class="next"><a href="#spring-tester">&#x2190; Spring Fatigue Tester</a><a href="#ground-station">Next: RF Tracking Ground Station &#x2192;</a></div>
@@ -446,6 +442,36 @@
     </section>
 
     <div class="next"><a href="#accessibath">&#x2190; AccessiBath</a><a href="#projects">All projects &#x2192;</a></div>
+  </div>
+</article>
+
+<!-- ============ HIGH-ALTITUDE BALLOON ============ -->
+<article data-view="high-altitude-balloon" hidden="">
+  <div class="wrap proj-top">
+    <a class="back" href="#projects">&#x2190; All projects</a>
+    <p class="kicker">NASA SEES &#xb7; UT-Austin Center for Space Research &#xb7; Summer 2024</p>
+    <h1>High-Altitude <em>Balloon</em></h1>
+  </div>
+
+  <div class="wrap">
+    <section class="sec panel context" aria-labelledby="h-hab-context">
+      <h2 id="h-hab-context">Context</h2>
+      <div class="prose">
+        <p>As a NASA SEES intern, I was on a team that launched and recovered a 36-inch high-altitude balloon carrying a SlimSat, a satellite sensor payload still in development, to measure temperature, humidity, pressure and altitude over Austin, Texas. We presented our published findings at AGU 2024.</p>
+        <ul>
+          <li><strong>Flight:</strong> predicted the flight path with Stratoflight and received live telemetry over a 70 cm Yagi antenna, then analyzed the flight data in Excel.</li>
+          <li><strong>Results:</strong> confirmed that pressure and temperature drop as altitude rises, and mapped a ~19&#xb0;F urban heat-island spread across campus with ground TinkerSats.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2>Project Poster</h2>
+      <a class="poster" href="images/nasa-sees-poster.webp" target="_blank" rel="noopener"><img src="images/nasa-sees-poster.webp" alt="NASA SEES team poster, Using Remote Sensing Satellites on High Altitude Balloons to Establish Meteorological Relationships: abstract, research topic, materials, methodology and roles, a campus heat map, tethered-flight temperature and humidity plots, untethered-flight altitude, pressure, humidity and temperature plots, and photos of the balloon, the SlimSat payload and the team." width="2000" height="1500" loading="lazy"></a>
+      <p class="note">Click the poster to open it full size.</p>
+    </section>
+
+    <div class="next"><a href="#projects">&#x2190; All projects</a></div>
   </div>
 </article>
 </main>
