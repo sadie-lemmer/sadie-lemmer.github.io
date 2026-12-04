@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title data-keep="">Sadie Lemmer Portfolio</title>
 <meta data-keep="" name="description" content="Sadie Lemmer, Mechanical Engineering at Duke University (Class of 2029). Engineering portfolio: spring fatigue tester, AccessiBath, and an RF tracking ground station for Duke AERO."><meta data-keep="" property="og:title" content="Sadie Lemmer | Engineering Portfolio"><meta data-keep="" property="og:description" content="Mechanical Engineering, Duke University. Projects in test-rig design, assistive devices and rocket ground systems."><link data-keep="" rel="icon" href="images/duke-d.png">
-<script data-keep="">(function(){var t=null;try{t=localStorage.getItem("sl-theme2")}catch(e){}document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light")})();</script>
+<script data-keep="">(function(){var t=null;try{t=localStorage.getItem("sl-theme2")}catch(e){}document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark")})();</script>
 <link data-keep="" rel="preconnect" href="https://fonts.googleapis.com">
 <link data-keep="" rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link data-keep="" rel="stylesheet" href="styles.css">
@@ -150,7 +150,6 @@
     <section class="sec" id="projects" aria-labelledby="h-projects">
       <h2 id="h-projects">Projects</h2>
 
-      <h3 class="group">Completed</h3>
       <div class="feat-pair">
         <a class="card feature" href="#spring-tester">
           <div class="art photo"><img src="images/spring-tester.webp" alt="Spring fatigue tester CAD render: belt drive, crank and slider on a base plate" width="1800" height="971"></div>
@@ -160,12 +159,11 @@
           <div class="art photo"><img src="images/accessibath.webp" alt="AccessiBath prototype: PVC frame holding a blue water tub, hair-wash basin on a stand, drain bucket and soap reservoir" width="861" height="900"></div>
           <div class="body"><p class="kicker">Design project &#xb7; Duke &#xb7; 2025&#x2013;26</p><h3>AccessiBath</h3><p>A portable bath for bedridden patients, with a custom water network including a soap integration and drainage system to shift from the sponge bath process.</p><span class="go">View project &#x2192;</span></div>
         </a>
+        <a class="card feature" href="#ground-station">
+          <div class="art photo"><img src="images/ground-station-sketch.jpg" alt="Hand sketch of the RF tracking ground station: a two-axis motorized antenna mount on a survey tripod" width="920" height="808"></div>
+          <div class="body"><p class="kicker">Duke AERO &#xb7; Project Co-Lead &#xb7; 2025 &#x2013; present</p><h3>RF Tracking Ground Station</h3><p>Automating our antenna tracking with a two-axis motorized mount that uses GPS telemetry to follow Duke AERO's competition rocket targeting a 30,000 ft apogee.</p><span class="go">View project &#x2192;</span></div>
+        </a>
       </div>
-
-      <h3 class="group">In progress</h3>
-      <a class="card text-only" href="#ground-station">
-        <div class="body"><p class="kicker">Duke AERO &#xb7; Project Co-Lead &#xb7; 2025 &#x2013; present</p><h3>RF Tracking Ground Station</h3><p>Automating our antenna tracking with a two-axis motorized mount that uses GPS telemetry to follow Duke AERO's competition rocket targeting a 30,000 ft apogee.</p><span class="go">View project &#x2192;</span></div>
-      </a>
 
       <h3 class="group">Past</h3>
       <div class="grid two-col">
@@ -238,13 +236,13 @@
         <div><h3><span>2.</span> Convert</h3><p>The pulley spins a crank. The crank arm turns rotation into linear motion, pushing a slider with springs attached, on linear guide rails.</p></div>
         <div><h3><span>3.</span> Load</h3><p>Two springs run between the slider and a fixed fixture, stretching every revolution until they fail.</p></div>
       </div>
-      <p style="margin-top:20px;max-width:46em">An adjustable crank slot sets the stroke anywhere from 1" to 4", so the same machine can run the standard test, or accelerated tests, for springs about 4.2" to 11.7" long.</p>
+      <p style="margin-top:20px">An adjustable crank slot sets the stroke anywhere from 1" to 4", so the same machine can run the standard test, or accelerated tests, for springs about 4.2" to 11.7" long.</p>
     </section>
 
     <section class="sec">
       <h2>Design Breakdown</h2>
       <figure class="cad"><img src="images/spring-tester-cad.webp" alt="SolidWorks model of the full machine on its base plate: driven pulley and crank disk at left, crank arm and pushing arm through the arm retainer, the motor behind, and the slider and static fixture holding two springs on guide rails, with leveling feet and handles." width="1787" height="520"><figcaption>Full assembly in SolidWorks.</figcaption></figure>
-      <p style="margin-bottom:18px;max-width:46em">The machine splits into five subassemblies. Each one mixes custom parts I designed in SolidWorks with catalogue parts.</p>
+      <p style="margin-bottom:18px">The machine splits into five subassemblies. Each one mixes custom parts I designed in SolidWorks with catalogue parts.</p>
       <div class="carousel" id="decomp" aria-roledescription="carousel" aria-label="Subassembly exploded views">
         <div class="car-track" tabindex="0">
           <figure class="car-slide" aria-roledescription="slide" aria-label="1 of 5"><img src="images/spring-tester-belt-drive.jpg" alt="Exploded view of the belt drive subassembly with numbered parts, custom and commercial parts shaded differently." width="720" height="310" loading="lazy"><figcaption><b>1 &#xb7; Belt drive</b><span>Motor, driver and driven pulleys, pulley fixtures, bearings and rotary shaft.</span></figcaption></figure>
@@ -367,7 +365,7 @@
 
     <section class="sec">
       <h2>Testing</h2>
-      <p style="margin-bottom:18px;max-width:46em">Each requirement became a pass/fail test with a numeric target, set before we built anything.</p>
+      <p style="margin-bottom:18px">Each requirement became a pass/fail test with a numeric target, set before we built anything.</p>
       <div class="tbl"><table>
         <thead><tr><th>Criterion</th><th>Test</th><th>Pass if</th><th>Result</th></tr></thead>
         <tbody>

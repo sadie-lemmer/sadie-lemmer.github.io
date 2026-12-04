@@ -18,7 +18,7 @@
     var view=pages[id]?id:'home';
     views.forEach(function(v){v.hidden=v.getAttribute('data-view')!==view});
     document.querySelectorAll('[data-nav]').forEach(function(a){var k=a.getAttribute('data-nav');var on=pages[id]?k===id:(sections[id]&&id!=='top'?k===id:false);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
-    if(pages[id]||!id||id==='top'){window.scrollTo(0,0);return;}
+    if(pages[id]||!id||id==='top'){window.scrollTo({top:0,left:0,behavior:'instant'});return;}
     if(sections[id]){var el=document.getElementById(id); if(el) el.scrollIntoView();}
   }
   window.addEventListener('hashchange',route); route();
