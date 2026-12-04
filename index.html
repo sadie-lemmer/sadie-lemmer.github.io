@@ -160,7 +160,7 @@
           <div class="body"><p class="kicker">Design project &#xb7; Duke &#xb7; 2025&#x2013;26</p><h3>AccessiBath</h3><p>A portable bath for bedridden patients, with a custom water network including a soap integration and drainage system to shift from the sponge bath process.</p><span class="go">View project &#x2192;</span></div>
         </a>
         <a class="card feature" href="#ground-station">
-          <div class="art photo"><img src="images/ground-station-sketch.jpg" alt="Hand sketch of the RF tracking ground station: a two-axis motorized antenna mount on a survey tripod" width="920" height="808"></div>
+          <div class="art photo on-white"><img src="images/ground-station-card.webp" alt="CAD model of the RF tracking ground station: two Yagi antennas and a helical antenna on a two-axis motorized mount" width="475" height="595"></div>
           <div class="body"><p class="kicker">Duke AERO &#xb7; Project Co-Lead &#xb7; 2025 &#x2013; present</p><h3>RF Tracking Ground Station</h3><p>Automating our antenna tracking with a two-axis motorized mount that uses GPS telemetry to follow Duke AERO's competition rocket targeting a 30,000 ft apogee.</p><span class="go">View project &#x2192;</span></div>
         </a>
       </div>
@@ -370,51 +370,34 @@
   </div>
 
   <div class="wrap">
-    <section class="sec">
-      <h2>The Goal</h2>
-      <div class="prose">
-        <p>Our Duke AERO rocket targets a 30,000 ft apogee in the IREC competition, the world's largest collegiate rocket engineering competition. At that range, it is impractical and difficult to manually operate and adjust an antenna based on the rocket's live location. So, the goal is to develop a ground station that tracks the rocket, receiving precise data throughout the whole flight, and moving the base and antenna accordingly.</p>
-      </div>
-    </section>
+    <div class="proj-head">
+      <figure class="cad-portrait"><img fetchpriority="high" src="images/ground-station-cad.webp" alt="CAD model of the ground station: a survey tripod carrying a round base plate with an electronics enclosure; a bracket on the plate holds a horizontal shaft with a timing pulley, which tilts a bar carrying two Yagi antennas and a helical antenna." width="475" height="1287"></figure>
 
-    <section class="sec" style="margin-bottom:0">
-      <h2>System Operation</h2>
-    </section>
-  </div>
-
-  <div class="band">
-    <div class="wrap trio">
-      <div><h3>1 &#xb7; Receive</h3><p>Takes in the rocket's GPS telemetry over the radio link.</p></div>
-      <div><h3>2 &#xb7; Compute</h3><p>Calculates the rocket's angle from the station in real time.</p></div>
-      <div><h3>3 &#xb7; Track</h3><p>Drives two motors to keep the antennas pointed at the rocket as it climbs.</p></div>
-    </div>
-  </div>
-
-  <div class="wrap">
-    <section class="sec">
-      <h2>Current Design</h2>
-      <div class="design">
-        <figure class="sketch"><img src="images/ground-station-sketch.jpg" alt="Hand sketch of the ground station: a survey tripod holding a round plate with an electronics enclosure; on the plate, a motor and thrust bearing turn a smaller plate, which carries a motor attached to a belt drive that tilts a bar holding two Yagi antennas and a helical antenna." width="920" height="808" loading="lazy"><figcaption>Concept sketch of the full station.</figcaption></figure>
+      <section class="sec panel context" aria-labelledby="h-gs-context">
+        <h2 id="h-gs-context">Context</h2>
         <div class="prose">
-          <ol class="steps">
-            <li><strong>Base.</strong> A survey tripod supports a large plate that holds the electronics enclosure.</li>
-            <li><strong>Azimuth (&#x3b8;).</strong> One motor rotates a smaller plate in the horizontal (x&#x2013;y) plane, about the vertical axis. A thrust bearing between the plates carries the load.</li>
-            <li><strong>Elevation (&#x3c6;).</strong> On the smaller plate, a motor and belt drive tilt a rod that carries the antennas up and down.</li>
-          </ol>
-          <p>Onboard electronics calculate the rocket's angle from its telemetry, and encoders on each motor close the loop so the motors rotate to exactly the commanded position.</p>
+          <p>Our Duke AERO rocket targets a 30,000 ft apogee at IREC, the world's largest collegiate rocketry competition. At that range, aiming antennas by hand isn't practical, so we're building a station that reads the rocket's GPS telemetry, computes its angle in real time, and drives two motors to keep the antennas on it for the whole flight.</p>
+          <p>A survey tripod carries the base plate and electronics. A geared BLDC motor turns the upper plate in azimuth (&#x3b8;), and a second BLDC with a belt drive tilts the antennas in elevation (&#x3c6;).</p>
         </div>
-      </div>
-    </section>
+        <div class="nums facts">
+          <div><b>30,000 ft</b><span>target apogee to track</span></div>
+          <div><b>28.3 &#xb0;/s</b><span>peak elevation rate, from 2025 IREC flight data</span></div>
+          <div><b>22.0 &#xb0;/s</b><span>peak azimuth rate</span></div>
+          <div><b>0.37 N&#xb7;m</b><span>torque needed in azimuth (0.29 N&#xb7;m in elevation), with a safety factor of 2</span></div>
+        </div>
+        <p class="status-line"><span class="st wait">In progress.</span> Full station modeled in CAD; finalizing the manufacturing plan next.</p>
+      </section>
+    </div>
 
     <section class="sec">
-      <h2>Analysis: Torque Required</h2>
+      <h2>Torque Analysis</h2>
       <div class="prose">
-        <p>Based on telemetry data from the 2025 IREC flight.</p>
+        <p>Tracking rates from the 2025 IREC flight telemetry:</p>
         <div class="eqs">
           <div class="eq"><span>(1) Elevation rate</span><div class="math"><i>&#x3c9;</i><sub>el</sub> = <span class="frac"><span>d<i>&#x3c6;</i></span><span>d<i>t</i></span></span> &#x2248; 28.28 &#xb0;/s</div></div>
           <div class="eq"><span>(2) Azimuthal rate</span><div class="math"><i>&#x3c9;</i><sub>az</sub> = <span class="frac"><span>d<i>&#x3b8;</i></span><span>d<i>t</i></span></span> &#x2248; 21.96 &#xb0;/s</div></div>
         </div>
-        <p>Each antenna is modeled as a rod pivoting about its end, using its estimated mass and length.</p>
+        <p>Each antenna is modeled as a rod pivoting about its end:</p>
         <div class="tbl"><table>
           <thead><tr><th>Antenna</th><th>Mass</th><th>Moment of inertia</th></tr></thead>
           <tbody>
@@ -424,27 +407,28 @@
             <tr><td><strong>Total</strong></td><td>~2.1 kg</td><td><strong>0.473 kg&#xb7;m&#xb2;</strong></td></tr>
           </tbody>
         </table></div>
-        <div class="eqs">
+        <div class="eqs three">
           <div class="eq"><span>(3) Torque, with safety factor s = 2</span><div class="math"><i>&#x3c4;</i> = <i>I</i> &#xb7; <i>&#x3b1;</i> &#xb7; <span class="frac"><span>&#x3c0;</span><span>180</span></span> &#xb7; <i>s</i></div></div>
           <div class="eq"><span>(4) Rod about its end</span><div class="math"><i>I</i> = <span class="frac"><span>1</span><span>3</span></span> <i>m L</i><sup>2</sup></div></div>
           <div class="eq"><span>(5) Angular acceleration</span><div class="math"><i>&#x3b1;</i> = <span class="frac"><span>&#x394;<i>&#x3c9;</i></span><span>&#x394;<i>t</i></span></span></div></div>
         </div>
         <div class="nums">
           <div><b>22.18 &#xb0;/s&#xb2;</b><span>azimuthal acceleration</span></div>
-          <div><b>~0.37 N&#xb7;m</b><span>torque required, azimuth</span></div>
-          <div><b>~0.29 N&#xb7;m</b><span>torque required, elevation</span></div>
+          <div><b>17.28 &#xb0;/s&#xb2;</b><span>elevation acceleration</span></div>
+          <div><b>0.473 kg&#xb7;m&#xb2;</b><span>total antenna moment of inertia</span></div>
         </div>
-        <p>The elevation acceleration is 17.28 &#xb0;/s&#xb2;. The safety factor of 2 covers friction in the gearbox and bearings and other loads the equation leaves out. These are approximate numbers: the exact weights of the antennas and electronics on the station are not final yet.</p>
+        <p>The safety factor of 2 covers gearbox and bearing friction. Numbers are approximate until the antenna and electronics weights are final.</p>
       </div>
     </section>
 
     <section class="sec">
-      <h2>Motor &amp; Controller Selection</h2>
+      <h2>Design &amp; Components</h2>
       <div class="prose">
         <ul>
-          <li><strong>Elevation (&#x3c6;): BLDC motor.</strong> Fast enough to keep up with the rocket during the initial boost.</li>
-          <li><strong>Azimuth (&#x3b8;): geared BLDC motor.</strong> The gear train turns the motor's high-speed, low-torque output into low-speed, high-torque, enough to rotate the plate with the antennas and electronics.</li>
-          <li><strong>Two ODrive S1 motor controllers.</strong> Each drives one BLDC and reads its encoder, with torque, velocity, trajectory, and position control.</li>
+          <li><strong>Azimuth (&#x3b8;): geared BLDC.</strong> Turns the upper plate on a thrust bearing; the gearing trades speed for the torque to swing the antennas and electronics.</li>
+          <li><strong>Elevation (&#x3c6;): BLDC with belt drive.</strong> Tilts the antenna bar, fast enough to keep up with the rocket during boost.</li>
+          <li><strong>Controls: two ODrive S1 controllers.</strong> Each drives one motor and reads its encoder, closing the loop so the motor holds exactly the commanded angle.</li>
+          <li><strong>Antennas:</strong> two Yagis (433 and 915 MHz) and a 3.4 GHz helical.</li>
         </ul>
       </div>
     </section>
@@ -452,11 +436,12 @@
     <section class="sec">
       <h2>Next Steps</h2>
       <div class="prose">
-        <ul>
-          <li><strong>CAD:</strong> model the full design in Onshape.</li>
-          <li><strong>Purchases:</strong> a survey tripod, a geared BLDC motor and two ODrive S1 motor controllers.</li>
-          <li><strong>Prototype:</strong> build and test the small-scale proof of concept.</li>
-        </ul>
+        <ol class="steps">
+          <li>Finalize the manufacturing plan and material selection.</li>
+          <li>Purchase all necessary components.</li>
+          <li>Assemble.</li>
+          <li>Test.</li>
+        </ol>
       </div>
     </section>
 
