@@ -11,7 +11,7 @@
 
   /* ---- routing ---- */
   var views=[].slice.call(document.querySelectorAll('[data-view]'));
-  var pages={'spring-tester':1,accessibath:1,'ground-station':1,resume:1};
+  var pages={'spring-tester':1,accessibath:1,'ground-station':1,'high-altitude-balloon':1,resume:1};
   var sections={projects:1,contact:1,top:1};
   function route(){
     var id=(location.hash||'').slice(1);
