@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title data-keep="">Sadie Lemmer Portfolio</title>
 <meta data-keep="" name="description" content="Sadie Lemmer, Mechanical Engineering at Duke University (Class of 2029). Engineering portfolio: spring fatigue tester, AccessiBath, and an RF tracking ground station for Duke AERO."><meta data-keep="" property="og:title" content="Sadie Lemmer | Engineering Portfolio"><meta data-keep="" property="og:description" content="Mechanical Engineering, Duke University. Projects in test-rig design, assistive devices and rocket ground systems."><link data-keep="" rel="icon" href="images/duke-d.png">
-<script data-keep="">(function(){var t=null;try{t=localStorage.getItem("sl-theme2")}catch(e){}document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light")})();</script>
+<script data-keep="">(function(){var t=null;try{t=localStorage.getItem("sl-theme2")}catch(e){}document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark")})();</script>
 <link data-keep="" rel="preconnect" href="https://fonts.googleapis.com">
 <link data-keep="" rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link data-keep="" rel="stylesheet" href="styles.css">
@@ -150,7 +150,6 @@
     <section class="sec" id="projects" aria-labelledby="h-projects">
       <h2 id="h-projects">Projects</h2>
 
-      <h3 class="group">Completed</h3>
       <div class="feat-pair">
         <a class="card feature" href="#spring-tester">
           <div class="art photo"><img src="images/spring-tester.webp" alt="Spring fatigue tester CAD render: belt drive, crank and slider on a base plate" width="1800" height="971"></div>
@@ -160,12 +159,11 @@
           <div class="art photo"><img src="images/accessibath.webp" alt="AccessiBath prototype: PVC frame holding a blue water tub, hair-wash basin on a stand, drain bucket and soap reservoir" width="861" height="900"></div>
           <div class="body"><p class="kicker">Design project &#xb7; Duke &#xb7; 2025&#x2013;26</p><h3>AccessiBath</h3><p>A portable bath for bedridden patients, with a custom water network including a soap integration and drainage system to shift from the sponge bath process.</p><span class="go">View project &#x2192;</span></div>
         </a>
+        <a class="card feature" href="#ground-station">
+          <div class="art photo"><img src="images/ground-station-sketch.jpg" alt="Hand sketch of the RF tracking ground station: a two-axis motorized antenna mount on a survey tripod" width="920" height="808"></div>
+          <div class="body"><p class="kicker">Duke AERO &#xb7; Project Co-Lead &#xb7; 2025 &#x2013; present</p><h3>RF Tracking Ground Station</h3><p>Automating our antenna tracking with a two-axis motorized mount that uses GPS telemetry to follow Duke AERO's competition rocket targeting a 30,000 ft apogee.</p><span class="go">View project &#x2192;</span></div>
+        </a>
       </div>
-
-      <h3 class="group">In progress</h3>
-      <a class="card text-only" href="#ground-station">
-        <div class="body"><p class="kicker">Duke AERO &#xb7; Project Co-Lead &#xb7; 2025 &#x2013; present</p><h3>RF Tracking Ground Station</h3><p>Automating our antenna tracking with a two-axis motorized mount that uses GPS telemetry to follow Duke AERO's competition rocket targeting a 30,000 ft apogee.</p><span class="go">View project &#x2192;</span></div>
-      </a>
 
       <h3 class="group">Past</h3>
       <div class="grid two-col">
@@ -209,71 +207,49 @@
   </div>
 
   <div class="wrap">
-    <section class="sec two">
-      <figure class="shot"><img src="images/spring-tester.webp" alt="The spring fatigue tester on a steel table: V-belt and large pulley driving a crank disk and arm at left, a pushing arm through a bearing block, and a slider carrying two extension springs to a fixed white fixture on steel guide rails." width="1800" height="971"></figure>
-      <div class="txt"><h2>The Goal</h2><p>Design a spring fatigue-testing machine that tests two springs at once until they fail, to cut outsourced testing costs and time, and to generate reliable data.</p></div>
-    </section>
+    <figure class="proj-hero"><img fetchpriority="high" src="images/spring-tester-hero.webp" alt="The spring fatigue tester on a steel table: V-belt and large pulley driving a crank disk and arm at left, a pushing arm through a bearing block, and a slider carrying two extension springs to a fixed white fixture on steel guide rails." width="1500" height="506"></figure>
 
-    <section class="sec">
-      <h2>Who, What, Where.</h2>
+    <section class="sec panel context" aria-labelledby="h-st-context">
+      <h2 id="h-st-context">Context</h2>
       <div class="prose">
-        <p>As a New Product Development intern at HEICO's Jet Avion in summer 2026, I joined a team developing a stronger replacement for a brake-control spring used in the rudder-pedal assemblies of the Boeing 787-8/-9/-10 aircraft. They needed fatigue testing on these springs and outsourced testing was costly, took a significant amount of time, and provided unreliable test data. My task was to design a testing machine that could be used in-house.&nbsp;</p>
+        <p>As a New Product Development intern at HEICO's Jet Avion, I designed an in-house fatigue tester for a brake-control spring in the rudder-pedal assemblies of the Boeing 787-8/-9/-10. Outsourced testing was costly, slow and gave unreliable data.</p>
+        <p>A 2 hp motor drives a crank through a 3:1 V-belt. The crank pushes a slider back and forth on guide rails, stretching two springs every revolution until they fail.</p>
       </div>
-    </section>
-  </div>
-
-  <div class="band">
-    <div class="wrap trio">
-      <div><h3>1 &#xb7; Capability</h3><p>Able to test two or more springs at once, with an adjustable 1&#x2013;4" stroke length and a 500 rpm target speed.</p></div>
-      <div><h3>2 &#xb7; Durability</h3><p>Cycles each spring until it breaks, giving the team real fatigue-life data in-house.</p></div>
-      <div><h3>3 &#xb7; Cost</h3><p>Whole machine cost about $10,000, which was the price of a single outsourced test.</p></div>
-    </div>
-  </div>
-
-  <div class="wrap">
-    <section class="sec">
-      <h2>How It Works</h2>
-      <div class="flow">
-        <div><h3><span>1.</span> Drive</h3><p>A three-phase 2 hp motor on a VFD turns a pulley through a V-belt with a 3:1 reduction.</p></div>
-        <div><h3><span>2.</span> Convert</h3><p>The pulley spins a crank. The crank arm turns rotation into linear motion, pushing a slider with springs attached, on linear guide rails.</p></div>
-        <div><h3><span>3.</span> Load</h3><p>Two springs run between the slider and a fixed fixture, stretching every revolution until they fail.</p></div>
+      <div class="nums facts">
+        <div><b>~$10k</b><span>total machine cost, the price of one outsourced test (target: under $15k)</span></div>
+        <div><b>2 springs</b><span>tested at once and cycled to failure</span></div>
+        <div><b>1&#x2013;4&quot;</b><span>adjustable stroke at a 500 rpm target, for springs 4.2&#x2013;11.7&quot; long</span></div>
+        <div><b>120 V</b><span>runs on a standard outlet; 48 &#xd7; 25 &#xd7; 12 in, two-person carry</span></div>
       </div>
-      <p style="margin-top:20px;max-width:46em">An adjustable crank slot sets the stroke anywhere from 1" to 4", so the same machine can run the standard test, or accelerated tests, for springs about 4.2" to 11.7" long.</p>
+      <p class="status-line"><span class="st ok">Design released and parts machined.</span> The Jet Avion team is now assembling it.</p>
     </section>
 
     <section class="sec">
       <h2>Design Breakdown</h2>
       <figure class="cad"><img src="images/spring-tester-cad.webp" alt="SolidWorks model of the full machine on its base plate: driven pulley and crank disk at left, crank arm and pushing arm through the arm retainer, the motor behind, and the slider and static fixture holding two springs on guide rails, with leveling feet and handles." width="1787" height="520"><figcaption>Full assembly in SolidWorks.</figcaption></figure>
-      <p style="margin-bottom:18px;max-width:46em">The machine splits into five subassemblies. Each one mixes custom parts I designed in SolidWorks with catalogue parts.</p>
-      <div class="carousel" id="decomp" aria-roledescription="carousel" aria-label="Subassembly exploded views">
-        <div class="car-track" tabindex="0">
-          <figure class="car-slide" aria-roledescription="slide" aria-label="1 of 5"><img src="images/spring-tester-belt-drive.jpg" alt="Exploded view of the belt drive subassembly with numbered parts, custom and commercial parts shaded differently." width="720" height="310" loading="lazy"><figcaption><b>1 &#xb7; Belt drive</b><span>Motor, driver and driven pulleys, pulley fixtures, bearings and rotary shaft.</span></figcaption></figure>
-          <figure class="car-slide" aria-roledescription="slide" aria-label="2 of 5"><img src="images/spring-tester-circular-attachment.jpg" alt="Exploded view of the circular attachment subassembly with numbered parts, custom and commercial parts shaded differently." width="720" height="310" loading="lazy"><figcaption><b>2 &#xb7; Circular attachment</b>Crank disk with an H-slot and T-nut that sets the crank radius, facilitating the 1&#x2013;4" stroke.</figcaption></figure>
-          <figure class="car-slide" aria-roledescription="slide" aria-label="3 of 5"><img src="images/spring-tester-arms.jpg" alt="Exploded view of the arms subassembly with numbered parts, custom and commercial parts shaded differently." width="720" height="310" loading="lazy"><figcaption><b>3 &#xb7; Arms</b><span>Crank arm and pushing arm on ball bearings, guided through a flanged bearing in the arm retainer.</span></figcaption></figure>
-          <figure class="car-slide" aria-roledescription="slide" aria-label="4 of 5"><img src="images/spring-tester-slider.jpg" alt="Exploded view of the slider subassembly with numbered parts, custom and commercial parts shaded differently." width="720" height="310" loading="lazy"><figcaption><b>4 &#xb7; Slider</b><span>The moving fixture: linear bearings on the guide rails, spools and dowels that hold the springs.</span></figcaption></figure>
-          <figure class="car-slide" aria-roledescription="slide" aria-label="5 of 5"><img src="images/spring-tester-static-fixture.jpg" alt="Exploded view of the static fixture subassembly with numbered parts, custom and commercial parts shaded differently." width="720" height="310" loading="lazy"><figcaption><b>5 &#xb7; Static fixture</b>The fixed end of the springs, with sleeve bearings, spools and a shoulder bolt to secure it to the base plate.</figcaption></figure>
-        </div>
-        <div class="car-nav">
-          <div class="car-dots"><button class="car-dot" type="button" data-i="0">Belt drive</button><button class="car-dot" type="button" data-i="1">Circular attachment</button><button class="car-dot" type="button" data-i="2">Arms</button><button class="car-dot" type="button" data-i="3">Slider</button><button class="car-dot" type="button" data-i="4">Static fixture</button></div>
-          <div class="car-btns"><button class="car-btn" type="button" data-dir="-1" aria-label="Previous subassembly">&#x2190;</button><button class="car-btn" type="button" data-dir="1" aria-label="Next subassembly">&#x2192;</button></div>
-        </div>
+      <p style="margin-bottom:18px">Five subassemblies, each mixing custom parts I designed in SolidWorks with catalogue parts.</p>
+      <div class="subs">
+          <figure class="sub"><img src="images/spring-tester-belt-drive.jpg" alt="Exploded view of the belt drive subassembly with numbered parts, custom and commercial parts shaded differently." width="720" height="310" loading="lazy"><figcaption><b>1 &#xb7; Belt drive</b>Motor, driver and driven pulleys, pulley fixtures, bearings and rotary shaft.</figcaption></figure>
+          <figure class="sub"><img src="images/spring-tester-circular-attachment.jpg" alt="Exploded view of the circular attachment subassembly with numbered parts, custom and commercial parts shaded differently." width="720" height="310" loading="lazy"><figcaption><b>2 &#xb7; Circular attachment</b>Crank disk with an H-slot and T-nut that sets the crank radius, facilitating the 1&#x2013;4" stroke.</figcaption></figure>
+          <figure class="sub"><img src="images/spring-tester-arms.jpg" alt="Exploded view of the arms subassembly with numbered parts, custom and commercial parts shaded differently." width="720" height="310" loading="lazy"><figcaption><b>3 &#xb7; Arms</b>Crank arm and pushing arm on ball bearings, guided through a flanged bearing in the arm retainer.</figcaption></figure>
+          <figure class="sub"><img src="images/spring-tester-slider.jpg" alt="Exploded view of the slider subassembly with numbered parts, custom and commercial parts shaded differently." width="720" height="310" loading="lazy"><figcaption><b>4 &#xb7; Slider</b>The moving fixture: linear bearings on the guide rails, spools and dowels that hold the springs.</figcaption></figure>
+          <figure class="sub"><img src="images/spring-tester-static-fixture.jpg" alt="Exploded view of the static fixture subassembly with numbered parts, custom and commercial parts shaded differently." width="720" height="310" loading="lazy"><figcaption><b>5 &#xb7; Static fixture</b>The fixed end of the springs, with sleeve bearings, spools and a shoulder bolt to secure it to the base plate.</figcaption></figure>
       </div>
     </section>
 
     <section class="sec">
       <h2>Load Analysis</h2>
       <div class="prose">
-        <p>I sized the motor for the worst case: the accelerated test, with a 2" stroke at 500 rpm and a spring rate of 6,410 N/m.</p>
+        <p>Motor sized for the worst case: an accelerated test with a 2" stroke at 500 rpm and a 6,410 N/m spring rate.</p>
         <div class="eqs">
           <div class="eq"><span>Crank speed</span><div class="math"><i>&#x3c9;</i> = <span class="frac"><span>2&#x3c0; &#xb7; 500</span><span>60</span></span> &#x2248; 52.4 rad/s</div></div>
           <div class="eq"><span>Torque and power</span><div class="math"><i>T</i> = <i>F r</i> sin <i>&#x3b8;</i>, &nbsp;<i>P</i> = <i>T &#x3c9;</i></div></div>
         </div>
         <div class="nums">
-          <div><b>~640 N</b><span>peak force, springs plus inertia</span></div>
+          <div><b>~640 N</b><span>peak force, about half spring load and half inertia</span></div>
           <div><b>8.3 N&#xb7;m</b><span>peak crank torque</span></div>
           <div><b>434 W</b><span>peak power</span></div>
         </div>
-        <p>About half the peak force comes from the springs at full stretch and half from accelerating the moving parts.</p>
       </div>
     </section>
 
@@ -281,34 +257,19 @@
       <h2>Design Decisions</h2>
       <div class="prose">
         <ul>
-          <li><strong>Belt drive with a 3:1 reduction:</strong> more torque at the crank with a lower power motor that could still operate on a 120V outlet, and the belt absorbs shock when a spring breaks.</li>
-          <li><strong>Two springs on one slider:</strong> twice the data per run, with balanced load on the guide shafts.</li>
-          <li><strong>Adjustable crank radius:</strong> one machine can run several different types of springs with different test requirements.</li>
-          <li><strong>17-4 stainless and 6061 aluminum:</strong> stainless where parts see cyclic load and aluminum on the moving parts for less weight and less inertial force.</li>
+          <li><strong>3:1 belt drive:</strong> more torque from a motor small enough for a 120 V outlet; the belt also absorbs shock when a spring breaks.</li>
+          <li><strong>Two springs on one slider:</strong> twice the data per run, with balanced load on the guide rails.</li>
+          <li><strong>Adjustable crank radius:</strong> one machine covers several spring types and test standards.</li>
+          <li><strong>17-4 stainless and 6061 aluminum:</strong> stainless where parts see cyclic load, aluminum on moving parts to cut inertia.</li>
         </ul>
       </div>
     </section>
 
     <section class="sec">
-      <h2>Requirements</h2>
-      <div class="tbl"><table>
-        <thead><tr><th>Requirement</th><th>Target</th><th>Status</th></tr></thead>
-        <tbody>
-          <tr><td>Speed</td><td>500 rpm</td><td><span class="st wait">Awaiting test</span></td></tr>
-          <tr><td>Cost</td><td>Under $15,000</td><td><span class="st ok">Met, ~$10k</span></td></tr>
-          <tr><td>Capacity</td><td>2 or more springs at once</td><td><span class="st ok">Met</span></td></tr>
-          <tr><td>Power</td><td>Standard 120 V outlet</td><td><span class="st ok">Met</span></td></tr>
-          <tr><td>Size and weight</td><td>Fits within HEICO facility; can be carried by 2 people</td><td><span class="st ok">Met, 48 &#xd7; 25 &#xd7; 12 in</span></td></tr>
-        </tbody>
-      </table></div>
-    </section>
-
-    <section class="sec">
-      <h2>Current Status</h2>
+      <h2>Build</h2>
       <div class="status">
         <div class="prose">
-          <p>The design was released and parts were made by the end of my internship. The team at Jet Avion is now assembling the machine.</p>
-          <p>Next: a cycle counter, a continuity circuit that detects a broken spring, then speed verification and durability testing.</p>
+          <p>Next steps: a cycle counter, a continuity circuit that detects a broken spring, then speed verification and durability testing.</p>
         </div>
         <figure><img src="images/spring-tester-assembly.jpg" alt="Assembly in progress at Jet Avion: machined aluminum parts of the tester laid out on the steel base plate, including the crank disk, H-slot insert, arm retainer, pushing arm, slider and static fixture, with McMaster-Carr hardware and tools nearby." width="900" height="1200" loading="lazy"><figcaption>Assembly in progress at Jet Avion.</figcaption></figure>
       </div>
@@ -367,7 +328,7 @@
 
     <section class="sec">
       <h2>Testing</h2>
-      <p style="margin-bottom:18px;max-width:46em">Each requirement became a pass/fail test with a numeric target, set before we built anything.</p>
+      <p style="margin-bottom:18px">Each requirement became a pass/fail test with a numeric target, set before we built anything.</p>
       <div class="tbl"><table>
         <thead><tr><th>Criterion</th><th>Test</th><th>Pass if</th><th>Result</th></tr></thead>
         <tbody>
